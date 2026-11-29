@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **A monkey was once tried and convicted for smoking a cigarette in South Bend, Indiana**
+- ⚡ Daily fun fact: **Each year there are approximately 20 billion coconuts produced worldwide**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
