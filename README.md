@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **Japan has approximately 200 volcanoes and is home to 10% of the active volcanoes in the world**
+- ⚡ Daily fun fact: **In 1873, Colgate made a toothpaste that was available in a jar**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
