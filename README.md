@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **A one ounce milk chocolate bar has 6 mg of caffeine**
+- ⚡ Daily fun fact: **The Planters Peanut Company mascot, Mr. Peanut, was created during a contest for schoolchildren in 1916**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
