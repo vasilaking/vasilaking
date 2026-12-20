@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **Throughout the South, peanuts were known as "Monkey Nuts," and "Goober peas," before the civil war**
+- ⚡ Daily fun fact: **It would take about fourteen and half million notes of currency to build a mile high stack**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
