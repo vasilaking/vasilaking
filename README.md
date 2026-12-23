@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **The fear of peanut butter sticking to the roof of the mouth is called Arachibutyrophobia**
+- ⚡ Daily fun fact: **Approximately 40% of the U.S. paper currency in circulation was counterfeit by the end of the Civil War**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
