@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **In the U.S., over one million gallons of cosmetics, drinks, and lotions are sold that contain aloe in them per year**
+- ⚡ Daily fun fact: **The "naked recreation and travel" industry has grown by 233% in the past decade**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
