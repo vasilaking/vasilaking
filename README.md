@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **More people are killed by donkeys annually than are killed in plane crashes**
+- ⚡ Daily fun fact: **Throughout the South, peanuts were known as "Monkey Nuts," and "Goober peas," before the civil war**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
