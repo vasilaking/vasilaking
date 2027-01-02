@@ -26,7 +26,7 @@
 
 - 📫 Mail me at **vasilaki@totsili.com**
 
-- ⚡ Daily fun fact: **Most lipstick contains fish scales**
+- ⚡ Daily fun fact: **Percentage of American men who say they would marry the same woman if they had it to do all over again: 80%**
 
 <!-- Contact -->
 <h3 align="left">Connect with me:</h3>
